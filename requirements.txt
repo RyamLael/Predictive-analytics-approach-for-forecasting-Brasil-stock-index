@@ -1,0 +1,6 @@
+tensorflow
+pandas
+numpy==2.3.3
+matplotlib
+scikit-learn
+jupyter
